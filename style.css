@@ -1,0 +1,91 @@
+/* Estilos para el encabezado con imagen de fondo */
+.header-con-fondo-1{
+    background-image: url('/asset/imagen_inicio.png'); /* ¡Ruta correcta a tu imagen! */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: rgb(0, 0, 0);
+
+    padding: 100px 20px;
+    min-height: 600px; /* Ajusta según sea necesario */
+    
+    /* Propiedades Flexbox para centrar el div.container */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centrado vertical del div.container */
+    align-items: center; /* Centrado horizontal del div.container */
+
+
+    
+
+    /* Sombra al texto para que resalte */
+    text-shadow: 2px 0px 8px rgb(31, 73, 75);
+}
+/* Estilos para el encabezado con imagen de fondo */
+.header-con-fondo-2{
+    background-image: url('/asset/imagen_amenazas.png'); /* ¡Ruta correcta a tu imagen! */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: rgb(0, 0, 0);
+
+    padding: 100px 20px;
+    min-height: 600px; /* Ajusta según sea necesario */
+     /* Propiedades Flexbox para centrar el div.container */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centrado vertical del div.container */
+    align-items: center; /* Centrado horizontal del div.container */
+    
+
+    /* Sombra al texto para que resalte */
+    text-shadow: 2px 0px 8px rgb(31, 73, 75);
+
+}
+/* Estilos para el encabezado con imagen de fondo */
+.header-con-fondo-3{
+    background-image: url('/asset/imagen_consejos.png'); /* ¡Ruta correcta a tu imagen! */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: rgb(0, 0, 0);
+
+    padding: 100px 20px;
+    min-height: 600px; /* Ajusta según sea necesario */
+ /* Propiedades Flexbox para centrar el div.container */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centrado vertical del div.container */
+    align-items: center; /* Centrado horizontal del div.container */
+    
+
+    /* Sombra al texto para que resalte */
+    text-shadow: 2px 0px 8px rgb(31, 73, 75);
+}
+
+card {
+    font-size: 2.5rem; /* ¡Ajusta este valor para hacer el texto más grande! */
+    font-weight: bold; /* Opcional: para que el texto sea más grueso */
+    margin-bottom: 1rem; /* Espacio debajo del texto */
+    max-width: 800px; /* Limita el ancho del texto para mejor lectura */
+    text-align: center; /* Asegura que el texto esté centrado */
+}    
+/* **NUEVO/MODIFICADO:** Centra el texto directamente dentro de h1 y p que están en header-con-fondo */,
+.header-con-fondo p {
+    text-align: center; /* ¡Asegura el centrado del texto! */
+    max-width: 800px; /* Limita el ancho del texto para mejor lectura */
+    margin-bottom: 1rem;
+    width: 100%; /* Asegura que h1 y p usen todo el ancho disponible para text-align funcionar */
+}
+
+
+/* Otros estilos personalizados que quieras añadir */
+.navbar-brand h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0;
+}
+
+.navbar-brand h3 {
+    font-size: 1rem;
+    opacity: 0.8;
+}
