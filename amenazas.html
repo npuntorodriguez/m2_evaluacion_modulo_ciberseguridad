@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>amenazas_ciberseguridad</title>
+    <!-- Importa Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Importa Bootstrap Icons para los iconos de las tarjetas -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#"><h2>Tu Escudo Inteligente:</h2><h3>Ciberseguridad al Alcance de Tu Mano</h3></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"> 
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="amenazas.html">Amenazas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="consejos.html">Consejos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="header-con-fondo-2 bg-primary text-white text-center py-5">
+        <div class="container text-center">
+            <h1>Amenazas Cibernéticas</h1>
+            <p>Conoce los riesgos y cómo protegerte</p>
+        </div>
+    </header> 
+
+    <!-- COMIENZO DEL CONTENIDO PRINCIPAL: Tarjetas Interactivas -->
+    <main class="container my-5">
+        <h2 class="text-center mb-5">Principales Tipos de Ataques</h2>
+        <div class="row justify-content-center">
+
+            <!-- Tarjeta 1: Phishing -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100 shadow card-amenaza">
+                    <div class="card-body text-center">
+                        <i class="bi bi-envelope-fill fs-1 text-danger"></i> 
+                        <h5 class="card-title mt-3">Phishing</h5>
+                        <p class="card-text">Técnicas de engaño para obtener información sensible haciéndose pasar por una entidad de confianza.</p>
+                        <button type="button" class="btn btn-outline-danger mt-3" data-bs-toggle="modal" data-bs-target="#modalPhishing">Ver Detalles</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tarjeta 2: Malware -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100 shadow card-amenaza">
+                    <div class="card-body text-center">
+                        <i class="bi bi-bug-fill fs-1 text-warning"></i>
+                        <h5 class="card-title mt-3">Malware</h5>
+                        <p class="card-text">Software malicioso diseñado para dañar, inutilizar o acceder sin permiso a sistemas informáticos.</p>
+                        <button type="button" class="btn btn-outline-warning mt-3" data-bs-toggle="modal" data-bs-target="#modalMalware">Ver Detalles</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta 3: Ransomware -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100 shadow card-amenaza">
+                    <div class="card-body text-center">
+                        <i class="bi bi-lock-fill fs-1 text-success"></i>
+                        <h5 class="card-title mt-3">Ransomware</h5>
+                        <p class="card-text">Tipo de malware que encripta tus archivos y exige un rescate (ransom) para devolverte el acceso.</p>
+                        <button type="button" class="btn btn-outline-success mt-3" data-bs-toggle="modal" data-bs-target="#modalRansomware">Ver Detalles</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sección de Carrusel de Casos Reales -->
+        <h2 class="text-center mb-4 mt-5">Casos Reales que Debe Conocer</h2>
+        <p class="text-center text-muted">Aprenda de experiencias para no caer en las mismas trampas.</p>
+
+        <div id="carouselExampleIndicators" class="carousel slide carousel-fade shadow-lg rounded" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner rounded">
+                <div class="carousel-item active">
+                    <!-- NOTA: Usar placeholder ya que la ruta /asset/caso_fraude.jpg no está disponible -->
+                    <img src="https://placehold.co/1200x400/0000FF/FFFFFF?text=Fraude+en+Línea" class="d-block w-100" alt="Imagen de fraude en línea" style="max-height: 400px; object-fit: cover;">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 p-3 rounded">
+                        <h5>El engaño del soporte técnico falso</h5>
+                        <p>Don Pedro, de 70 años, recibió una llamada de un supuesto "soporte técnico" de su banco que le pedía sus claves para "solucionar un problema urgente". Don Pedro proporcionó los datos y perdió todos sus ahorros.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                     <!-- NOTA: Usar placeholder ya que la ruta /asset/caso_ransomware.jpg no está disponible -->
+                    <img src="https://placehold.co/1200x400/FF0000/FFFFFF?text=Ransomware+en+Negocio" class="d-block w-100" alt="Imagen de ataque ransomware" style="max-height: 400px; object-fit: cover;">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 p-3 rounded">
+                        <h5>Archivos "secuestrados" en su negocio</h5>
+                        <p>Una pequeña empresa vio todos sus archivos encriptados y le exigían un pago para liberarlos. No tenían copias de seguridad. Tuvieron que cerrar por varios días para recuperar la información.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                     <!-- NOTA: Usar placeholder ya que la ruta /asset/caso_identidad.jpg no está disponible -->
+                    <img src="https://placehold.co/1200x400/00FF00/000000?text=Suplantación+de+Identidad" class="d-block w-100" alt="Imagen de suplantación de identidad" style="max-height: 400px; object-fit: cover;">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 p-3 rounded">
+                        <h5>El amigo que no era amigo</h5>
+                        <p>María recibió un mensaje de Facebook de un "amigo" pidiéndole dinero urgente. Era una suplantación de identidad. Afortunadamente, María llamó a su amigo y descubrió el engaño antes de enviar dinero.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <div class="container">
+            <p>&copy; 2025 Tu Escudo Inteligente. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- SECCIÓN DE MODALES (Ventanas Emergentes) -->
+
+    <!-- Modal 1: Phishing (Ya estaba definido) -->
+    <div class="modal fade" id="modalPhishing" tabindex="-1" aria-labelledby="modalPhishingLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-danger text-white">
+                    <h5 class="modal-title" id="modalPhishingLabel">Phishing: No caiga en el anzuelo</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p>El phishing es como un "pescador" que lanza un "anzuelo" disfrazado de correo electrónico, mensaje de texto o llamada telefónica legítima. Su objetivo es que usted "muerda" y revele información sensible como contraseñas, números de tarjeta de crédito o datos bancarios.</p>
+                    <h6>¿Cómo lo identifico?</h6>
+                    <ul>
+                        <li>Mensajes con errores de ortografía o gramática.</li>
+                        <li>Solicitudes urgentes de información personal o financiera.</li>
+                        <li>Enlaces sospechosos que no coinciden con la dirección real del sitio.</li>
+                        <li>Remitentes desconocidos o que se hacen pasar por empresas conocidas.</li>
+                    </ul>
+                    <h6>Consejo clave:</h6>
+                    <p class="alert alert-warning">Siempre verifique el remitente y la dirección del enlace antes de hacer clic. Si duda, contacte directamente a la empresa por sus canales oficiales.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Entendido</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Modal 2: Malware (Nuevo) -->
+    <div class="modal fade" id="modalMalware" tabindex="-1" aria-labelledby="modalMalwareLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-warning text-dark">
+                    <h5 class="modal-title" id="modalMalwareLabel">Malware: El Software Malicioso</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p>El Malware (software malicioso) es un término general para cualquier programa creado para infiltrarse o dañar un sistema informático sin el consentimiento del usuario. Hay muchos tipos, incluyendo virus, troyanos y spyware.</p>
+                    <h6>Tipos Comunes de Malware:</h6>
+                    <ul>
+                        <li>**Virus:** Se adjunta a archivos legítimos y se replica al ejecutarse.</li>
+                        <li>**Troyano:** Disfrazado de software útil, pero ejecuta acciones maliciosas en secreto.</li>
+                        <li>**Spyware:** Monitorea y recopila información sobre las actividades del usuario (claves, navegación) sin su conocimiento.</li>
+                    </ul>
+                    <h6>Consejo clave:</h6>
+                    <p class="alert alert-info">Mantenga siempre un software antivirus y antimalware actualizado y activo. Escanee regularmente su sistema y evite descargar software de fuentes no confiables.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Entendido</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3: Ransomware (Nuevo) -->
+    <div class="modal fade" id="modalRansomware" tabindex="-1" aria-labelledby="modalRansomwareLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="modalRansomwareLabel">Ransomware: El Secuestro de Datos</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p>El Ransomware secuestra sus datos encriptándolos y pide un rescate (generalmente en criptomonedas) para liberarlos. Pagar el rescate **no garantiza** la recuperación de los archivos.</p>
+                    <h6>¿Cómo se propaga?</h6>
+                    <ul>
+                        <li>A través de archivos adjuntos maliciosos en correos electrónicos o mensajes.</li>
+                        <li>Explotando vulnerabilidades de software no parcheadas.</li>
+                        <li>Descargas automáticas (drive-by) en sitios web comprometidos.</li>
+                    </ul>
+                    <h6>Consejo clave:</h6>
+                    <p class="alert alert-danger">La mejor defensa es la prevención: **realice copias de seguridad (backups) de sus datos regularmente** en un disco externo o servicio en la nube que no esté conectado permanentemente a su red.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Entendido</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Importa el JavaScript de Bootstrap al final del body -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
